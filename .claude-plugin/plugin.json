@@ -1,7 +1,7 @@
 {
   "name": "tiktokio-video-tools",
   "displayName": "TikTokio Video Tools",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "description": "Trim, compress, convert, resize and make MP3s, GIFs and still frames from video files on your own computer, using ffmpeg.",
   "author": { "name": "The Doers Firm LTD", "email": "contact@tiktokio.si", "url": "https://tiktokio.si" },
   "homepage": "https://tiktokio.si/tools/",
