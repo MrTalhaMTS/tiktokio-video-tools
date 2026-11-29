@@ -5,7 +5,7 @@ resize for vertical, square or widescreen, create GIFs, save still frames and co
 
 ## Requirements
 
-Python 3.9 or newer and [ffmpeg](https://ffmpeg.org) (macOS: `brew install ffmpeg`, Windows:
+[ffmpeg](https://ffmpeg.org) (macOS: `brew install ffmpeg`, Windows:
 `winget install ffmpeg`, Linux: `sudo apt install ffmpeg`).
 
 ## Examples
@@ -17,8 +17,10 @@ Python 3.9 or newer and [ffmpeg](https://ffmpeg.org) (macOS: `brew install ffmpe
 
 ## What it runs
 
-Claude runs the included Python script (`skills/edit-video/scripts/video.py`), which runs `ffmpeg`
-and, if present, `ffprobe` on the file you name and writes the result as a new file.
+The plugin is a single skill: written instructions, with no scripts or programs of its own. When you
+ask for an edit, Claude runs `ffmpeg` (and `ffprobe` to read a file's length and size) on the file you
+name, using the commands in `skills/edit-video/SKILL.md`. Every command uses ffmpeg's `-n` option, so
+an existing file is never overwritten, and the result is saved as a new file.
 
 ## Your data
 
@@ -31,5 +33,5 @@ MIT, see [LICENSE](LICENSE).
 
 ## Problems
 
-"ffmpeg is not installed": install it, or set the `FFMPEG` environment variable to its path.
+"ffmpeg is not installed": install it as shown above, then ask again.
 Support: contact@tiktokio.si
